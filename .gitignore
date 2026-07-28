@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+*.env
+backend/.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio downloads & persistent vector DB
+downloads/
+vector_db/
+backend/downloads/
+backend/vector_db/
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

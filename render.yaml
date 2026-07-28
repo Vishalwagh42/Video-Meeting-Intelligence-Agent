@@ -1,0 +1,22 @@
+services:
+  # Backend API Web Service
+  - type: web
+    name: video-assistant-backend
+    rootDir: backend
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore
+    envVars:
+      - key: MISTRAL_API_KEY
+        sync: false
+
+  # Frontend Static Site
+  - type: static
+    name: video-assistant-frontend
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://video-assistant-backend.onrender.com
