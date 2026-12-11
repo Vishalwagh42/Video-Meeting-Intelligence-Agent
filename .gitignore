@@ -1,21 +1,28 @@
-# Environment & secrets
+
+# Environment & Secrets
 .env
+.env.*
 *.env
-backend/.env
+**/.env
+**/.env.*
+!.env.example
 
 # Python
 .venv/
+venv/
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
-# Audio downloads & persistent vector DB
+# Audio Downloads & Persistent Vector DB
 downloads/
 vector_db/
 backend/downloads/
 backend/vector_db/
 
 # Node & Frontend
+node_modules/
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
@@ -24,3 +31,4 @@ frontend/.vite/
 .DS_Store
 .vscode/
 .idea/
+Thumbs.db
